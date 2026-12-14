@@ -1,12 +1,14 @@
 # Oprawa Hub
 
-**[Скачать 1.3.0-preview.2 с интерфейсом 4K для Google TV Streamer](https://github.com/oprawa228-hub/oprawa-hub/releases/download/v1.3.0-preview.2/Oprawa-Hub-1.3.0-preview.2.apk)** · [SHA-256](https://github.com/oprawa228-hub/oprawa-hub/releases/download/v1.3.0-preview.2/Oprawa-Hub-1.3.0-preview.2.apk.sha256)
+**[Скачать 1.3.0-preview.3 с интерфейсом 4K для Google TV Streamer](https://github.com/oprawa228-hub/oprawa-hub/releases/download/v1.3.0-preview.3/Oprawa-Hub-1.3.0-preview.3.apk)** · [SHA-256](https://github.com/oprawa228-hub/oprawa-hub/releases/download/v1.3.0-preview.3/Oprawa-Hub-1.3.0-preview.3.apk.sha256)
 
 **[Стабильная 1.1.0 для Android TV](https://github.com/oprawa228-hub/oprawa-hub/releases/download/v1.1.0/Oprawa-Hub-1.1.0.apk)** · [Выпуски](https://github.com/oprawa228-hub/oprawa-hub/releases) · [SHA-256](https://github.com/oprawa228-hub/oprawa-hub/releases/download/v1.1.0/Oprawa-Hub-1.1.0.apk.sha256)
 
-Текст, карточки и элементы управления на Google TV Streamer теперь рисуются в 3840 × 2160, когда приставка выводит 4K и Android выделяет приложению окно 1920 × 1080. Размер элементов и управление с пульта сохраняются. На других моделях и при недоступности 4K используется обычный режим.
+На Google TV Streamer фокус быстрее перемещается между карточками первой страницы. Фон панели сохраняется в полном разрешении 4K. При переходе между днями календарь повторно использует подсчёты за месяц. В длинных заметках Notion переносы строк сохраняются при прокрутке.
 
-Отдельное приложение для Android TV и Google TV, начиная с Android 8. Стабильная версия включает пять расширений. В предварительной 1.3.0-preview.2 шесть расширений, включая медиатеку Jellyfin. Добавлены подсказки городов при вводе, чтение событий Google Календаря и задачи Notion. Любые из них можно скрыть, вернуть и переставить. Реклама и голосовые функции отсутствуют.
+Текст, карточки и элементы управления на Google TV Streamer рисуются в 3840 × 2160, когда приставка выводит 4K и Android выделяет приложению окно 1920 × 1080. Размер элементов и управление с пульта сохраняются. На других моделях и при недоступности 4K используется обычный режим.
+
+Отдельное приложение для Android TV и Google TV, начиная с Android 8. Стабильная версия включает пять расширений. В предварительной 1.3.0-preview.3 шесть расширений, включая медиатеку Jellyfin. Добавлены подсказки городов при вводе, чтение событий Google Календаря и задачи Notion. Любые из них можно скрыть, вернуть и переставить. Реклама и голосовые функции отсутствуют.
 
 ## Как установить
 
